@@ -12,7 +12,7 @@ your personal GitHub repo.
 
    It is suggested that you might name the branch something like:
 
-        **issue-**_<issue#>_
+        issue-<issue#>
 
    e.g.,    issue-429
 
