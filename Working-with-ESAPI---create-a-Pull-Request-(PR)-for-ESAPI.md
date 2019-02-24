@@ -39,4 +39,4 @@ your personal GitHub repo.
 
 9. Once your PR has been accepted, you can delete that branch on your forked repository if you wish. (Of course, if you haven't merged locally, as per the previous step, you probably will want to do that first.)
 
-For additional details see the file **CONTRIBUTING-TO-ESAPI.txt**
+You can find additional details in the file '[CONTRIBUTING-TO-ESAPI.txt](https://raw.githubusercontent.com/ESAPI/esapi-java-legacy/develop/CONTRIBUTING-TO-ESAPI.txt)'
