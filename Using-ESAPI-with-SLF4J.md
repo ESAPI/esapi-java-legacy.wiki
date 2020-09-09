@@ -1,5 +1,3 @@
-# Using ESAPI with SLF4J
-
 As of ESAPI 2.2.0.0, ESAPI has supported, although some minor bugs may have kept it from being trivially usable.
 
 This wiki page describes 2 configurations:
