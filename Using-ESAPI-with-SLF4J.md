@@ -21,21 +21,24 @@ This section is under development; until then see [GitHub issue #569](https://gi
 ## SLF4J using Log4J 2.x
 Since ESAPI (as of 2.2.1.1) is currently using SLF4J 1.7.30, you will need to include the dependency log4j-slf4j-impl in Maven or Gradle or whatever your build mechanism is. You will also need to include all the usual Log4J 2.x dependencies as well. For example, for Maven, this might look something like:
 
-`<dependency>`
-    `<groupId>org.apache.logging.log4j</groupId>`
-    `<artifactId>log4j-slf4j-impl</artifactId>`
-    `<version>2.9.0</version>`
-`</dependency>`
-`<dependency>`
-    `<groupId>org.apache.logging.log4j</groupId>`
-    `<artifactId>log4j-api</artifactId>`
-    `<version>2.13.3</version>`
-`</dependency>`
-`<dependency>`
-    `<groupId>org.apache.logging.log4j</groupId>`
-    `<artifactId>log4j-core</artifactId>`
-    `<version>2.13.3</version>`
-`</dependency>`
+```
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-slf4j-impl</artifactId>
+    <version>2.9.0</version>
+</dependency>
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-api</artifactId>
+    <version>2.13.3</version>
+</dependency>
+<dependency>
+    <groupId>org.apache.logging.log4j</groupId>
+    <artifactId>log4j-core</artifactId>
+    <version>2.13.3</version>
+</dependency>
+```
+
 
 
 The SLF4J binding provided in log4j-slf4j-impl will cause all the SLF4J APIs to be routed to Log4J 2. This should allow the standard SLF4J and Log4J 2 configurations as normally used with SL4JF and Log4J 2.x to work with ESAPI as well. 
