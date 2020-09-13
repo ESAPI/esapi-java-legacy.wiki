@@ -1,4 +1,4 @@
-As of ESAPI 2.2.0.0, ESAPI has supported, although some minor bugs may have kept it from being trivially usable.
+As of ESAPI 2.2.0.0, ESAPI has supported, although some minor bugs may have kept it from being trivially usable if you wish to use SLF4J with ESAPI, we would recommend _at least_ 2.2.1.0 and ideally 2.2.1.1 or later.
 
 This wiki page describes 2 configurations:
 * SLF4J using Logback
