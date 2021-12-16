@@ -25,17 +25,17 @@ Since ESAPI (as of 2.2.1.1) is currently using SLF4J 1.7.30, you will need to in
 <dependency>
     <groupId>org.apache.logging.log4j</groupId>
     <artifactId>log4j-slf4j-impl</artifactId>
-    <version>2.9.0</version>
+    <version>2.16.0</version>
 </dependency>
 <dependency>
     <groupId>org.apache.logging.log4j</groupId>
     <artifactId>log4j-api</artifactId>
-    <version>2.13.3</version>
+    <version>2.16.0</version>
 </dependency>
 <dependency>
     <groupId>org.apache.logging.log4j</groupId>
     <artifactId>log4j-core</artifactId>
-    <version>2.13.3</version>
+    <version>2.16.0</version>
 </dependency>
 ```
 
