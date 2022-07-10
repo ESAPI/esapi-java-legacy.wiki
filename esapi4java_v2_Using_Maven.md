@@ -16,3 +16,4 @@ If you want to use Releases from Maven Central
       </dependency>
    </dependencies>
 ```
+You can find the latest release information, including the release #, [here](https://github.com/ESAPI/esapi-java-legacy/releases/latest).
