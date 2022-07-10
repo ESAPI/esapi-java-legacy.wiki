@@ -1,4 +1,6 @@
-As of ESAPI 2.2.0.0, ESAPI has supported, although some minor bugs may have kept it from being trivially usable if you wish to use SLF4J with ESAPI, we would recommend _at least_ 2.2.1.0 and ideally 2.2.1.1 or later.
+[**Special note**: We generally do not keep various library versions mentioned here up-to-date with the latest release version, but as part of good general security and program hygiene, we advise you to always use the latest supported version whenever feasible.]
+
+As of ESAPI 2.2.0.0, ESAPI has supported, although some minor bugs may have kept it from being trivially usable if you wish to use SLF4J with ESAPI, we would recommend _at least_ 2.2.1.0 and ideally the latest official version of ESAPI.
 
 This wiki page describes 2 configurations:
 * SLF4J using Logback
