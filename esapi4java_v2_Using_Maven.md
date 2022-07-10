@@ -12,32 +12,7 @@ If you want to use Releases from Maven Central
       <dependency>
          <groupId>org.owasp.esapi</groupId>
          <artifactId>esapi</artifactId>
-         <version>2.1.0.0</version>
-      </dependency>
-   </dependencies>
-```
-If you want to use Snapshot Releases (Do not use Snapshots in Production Applications! No guarantees are made to the reliability of these builds, these are nightly or on-demand snapshot builds of the trunk - They should be used for development and evaluation purposes only). Previous releases are 2.0GA, 2.0.1.0, and 2.1.0.0. A 2.2.0.0 release is planned for by 2Q2019.
-```
-    <repositories>
-        <repository>
-            <!-- For ESAPI Snapshots -->
-            <id>snapshots.oss.sonatype.com</id>
-            <name>googlecode-snapshots at sonatype.com</name>
-            <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
-    </repositories>
-
-   <dependencies>
-      <dependency>
-         <groupId>org.owasp.esapi</groupId>
-         <artifactId>esapi</artifactId>
-         <version>2.2.0.0-SNAPSHOT</version>
+         <version>latest_esapi_release_number_here</version>
       </dependency>
    </dependencies>
 ```
