@@ -1,4 +1,4 @@
-# 1st DRAFT - Work in Progress - this is an opinion piece of Kevin Wall
+# DRAFT - Work in Progress - this is an opinion piece of Kevin Wall
 Note: The opinions expressed herein are my own and may not reflect the rest of OWASP or other AppSec professionals. -kevin wall
 
 ## Introduction
