@@ -1,3 +1,8 @@
+## VERSION COMPATIBILITY NOTICE
+Content in this document pertaining to java.util.LogManager system property configurations apply to versions AFTER 2.5.0.0 (not inclusive).
+
+
+***
 
 ## Configure ESAPI to use the JavaLogFactory
 The ESAPI.properties file must contain the required key `ESAPI.Logger`, and the value must be configured to the fully-qualified name of the `org.owasp.esapi.LogFactory` implementation to be used.
