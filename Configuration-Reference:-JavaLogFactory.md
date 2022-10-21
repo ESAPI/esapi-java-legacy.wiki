@@ -1,6 +1,7 @@
 ## VERSION COMPATIBILITY NOTICE
-Content in this document pertaining to java.util.LogManager system property configurations apply to versions AFTER 2.5.0.0 (not inclusive).
+Configuration of JavaLogFactory pertains to version 2.5.0.0 or later.
 
+Content in this document pertaining to java.util.LogManager system property configurations apply to versions **AFTER 2.5.0.0** (not inclusive).
 
 ***
 
