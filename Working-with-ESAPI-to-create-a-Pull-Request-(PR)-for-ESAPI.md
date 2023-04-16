@@ -18,7 +18,7 @@ your personal GitHub repo.
 
    But that only makes sense if your PR is only going to include a single issue.  You can use something like 'issues-385+386' or you can create a branch name that is relevant to the issues that you want to address (e.g., 'logSpecial' for issues 385 and 386), etc. Use your best judgement.
 
-5. Make your changes on your local system and commit your changes.
+5. Make your changes on your local system and commit your changes. **IMPORTANT NOTE**: ESAPI now has enabled "branch protection" for the **master** and **develop** branches and thus if you want your PR to be merged, you must be doing _signed_ commits.
 
 6. Push your changes to your forked repository (i.e., the 'origin'). E.g.,
 
