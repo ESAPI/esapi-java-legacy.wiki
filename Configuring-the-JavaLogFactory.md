@@ -1,4 +1,4 @@
-h2. Java 8 Configuration
+## Java 8 Configuration
 To configure the JavaLogFactory for ESAPI configure the java.util.logging.LogManager instance within the jvm by specifying 
 
 `-Djava.util.logging.config.file=path/to/configuration.properties`
