@@ -67,6 +67,7 @@ The JavaLogFactory class will not be loaded to the runtime, and will cause downs
 ### Diagnosing Common Problems
 #### I've Added esapi-java-logging.properties, and now other system log formats have changed!
 
+(**Note**: This section only applies if you are using a version of ESAPI between 2.5.0.0 and 2.5.4.0. Otherwise, see the ["Configuring the JavaLogFactory" wiki page](https://github.com/ESAPI/esapi-java-legacy/wiki/Configuring-the-JavaLogFactory).)
 If there is no detectable LogMaganger configuration, ESAPI reads a supplied esapi-java-logging.properties configuration and applies those configurations to the java LogManager for the runtime.  This can lead to race conditions on startup among projects that supply independent logging configurations, each one setting the local configuration as the java LogManager default.
 
 To resolve this for ESAPI:  Set the LogMaganger system properties as identified above in **Configure the Java Logging Output/Application-Wide LogManger Configuration**
