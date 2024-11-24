@@ -9,7 +9,7 @@ This wiki page describes 2 configurations:
 The remainder of this page assumes you will be using ESAPI 2.2.1.1 and that you already know how to use and configure ESAPI.
 
 ## Configuring ESAPI to use SLF4J
-Download the [esapi-2.2.1.1-configuration.jar](https://github.com/ESAPI/esapi-java-legacy/releases/download/esapi-2.2.1.1/esapi-2.2.1.1-configuration.jar) and unjar the file to extract the ESAPI.properties file.
+Download the the latest esapi-_version_-configuration.jar from the [latest ESAPI release](https://github.com/ESAPI/esapi-java-legacy/releases/latest), but note if you are using an older version it needs to at least be relese 2.2.1.0 or later. Unjar the configuration file you downloaded to extract the ESAPI.properties file.
 
 Place the ESAPI.properties file in a place where it will be picked up by ESAPI. Set the ESAPI property as follows to use SLF4J for logging:
 
